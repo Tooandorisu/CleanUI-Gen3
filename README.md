@@ -53,7 +53,18 @@ Found under OPTIONS → MODS → Gen3 Clean UI:
 - Pokédex (list, entry, size page, SEARCH and START menu), Trainer Card, region map and FLY map
 - PokéNav: main menus, CONDITION search and condition page, Match Call (including calls on the field), Ribbons list
 
-Translation mods work: names, items, moves and descriptions come from the game, so they show in the translated language. Clean UI's own headings are in English.
+## Translations
+
+Names, items, moves and descriptions come from the game, so a translation mod's text shows in the clean menus as well.
+
+Clean UI's own headings and hints (BAG, CANCEL, MATCH CALL, button hints and so on) can be translated too, from version 0.23.0. Clean UI looks them up in the same string list translation mods already fill, so a translation mod adds lines like these:
+
+```lua
+mod.content.strings:override("CANCEL", "AVBRYT")          -- everywhere
+mod.content.strings:override("cleanui|CANCEL", "AVBRYT")  -- Clean UI only
+```
+
+[`translation-template.lua`](translation-template.lua) lists all of Clean UI's text, ready to copy. `%s` is a value that gets filled in; keep the same number of them.
 
 ## Still the original look
 

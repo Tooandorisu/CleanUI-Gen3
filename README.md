@@ -24,12 +24,15 @@ Found under OPTIONS → MODS → Gen3 Clean UI:
 **Everywhere**
 - Title screen, NEW GAME / CONTINUE, options and naming
 - START menu (also in the Safari Zone, with MODS added)
-- Text boxes, YES/NO and list choices
+- Text boxes, YES/NO and list choices, and lists opened by scripts (store elevators, prize lists)
+- Money, coins, berry powder and elevator floor boxes
+- Text boxes in the evolution, egg hatching and trade scenes
 - Mod manager and mod option pages
 - Text codes like `{PLAYER}` and button symbols are filled in
 
 **Pokémon**
 - Party (including choosing a Pokémon for Day-Care, trades, move tutors and mail), summary pages, stat growth
+- Move Relearner and the Day-Care "which one" list
 - Pokémon sprites everywhere they fit, shiny ones shown as shiny
 - Status and Pokérus badges
 
@@ -48,13 +51,13 @@ Found under OPTIONS → MODS → Gen3 Clean UI:
 
 **Ruby / Sapphire / Emerald**
 - Pokédex (list, entry, size page, SEARCH and START menu), Trainer Card, region map and FLY map
-- PokéNav: main menus, CONDITION search and condition page, Match Call, Ribbons list
+- PokéNav: main menus, CONDITION search and condition page, Match Call (including calls on the field), Ribbons list
 
 Translation mods work: names, items, moves and descriptions come from the game, so they show in the translated language. Clean UI's own headings are in English.
 
 ## Still the original look
 
-Some screens still use the game's own graphics, among them the Move Relearner, evolution and egg hatching scenes, the Day-Care list, Match Call calls on the field (Emerald), the Hall of Fame, contests, Secret Bases, the Battle Frontier and link/Union Room screens. These are on the list for later versions.
+Some screens still use the game's own graphics, among them the RSE Pokédex AREA and CRY pages, reading a letter, the Hall of Fame, contests, Secret Bases, the Battle Frontier and link/Union Room screens. These are on the list for later versions.
 
 ## Works with
 

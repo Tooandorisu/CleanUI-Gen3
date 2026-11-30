@@ -50,7 +50,7 @@ Found under OPTIONS → MODS → Gen3 Clean UI:
 - Pokédex (list, entry, habitat pages), Trainer Card, Town Map and FLY map, Fame Checker, Teachy TV
 
 **Ruby / Sapphire / Emerald**
-- Pokédex (list, entry, size page, SEARCH and START menu), Trainer Card, region map and FLY map
+- Pokédex (list, entry, AREA, CRY and SIZE pages, SEARCH and START menu), Trainer Card, region map and FLY map
 - PokéNav: main menus, CONDITION search and condition page, Match Call (including calls on the field), Ribbons list
 
 ## Translations
@@ -68,7 +68,7 @@ mod.content.strings:override("cleanui|CANCEL", "AVBRYT")  -- Clean UI only
 
 ## Still the original look
 
-Some screens still use the game's own graphics, among them the RSE Pokédex AREA and CRY pages, reading a letter, the Hall of Fame, contests, Secret Bases, the Battle Frontier and link/Union Room screens. These are on the list for later versions.
+Some screens still use the game's own graphics, among them reading a letter, the Hall of Fame, contests, Secret Bases, the Battle Frontier and link/Union Room screens. These are on the list for later versions.
 
 ## Works with
 
